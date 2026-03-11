@@ -1,0 +1,49 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.chatapp:ChatApp >-------------------------
+[INFO] Building ChatApp Maven Webapp 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] >>> jetty:11.0.26:run (default-cli) > test-compile @ ChatApp >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ChatApp ---
+[INFO] skip non existing resourceDirectory C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ChatApp ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ChatApp ---
+[INFO] skip non existing resourceDirectory C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ChatApp ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< jetty:11.0.26:run (default-cli) < test-compile @ ChatApp <<<
+[INFO] 
+[INFO] 
+[INFO] --- jetty:11.0.26:run (default-cli) @ ChatApp ---
+[INFO] Configuring Jetty for project: ChatApp Maven Webapp
+[INFO] Classes = C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\target\classes
+[INFO] Context path = /ChatApp
+[INFO] Tmp directory = C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\target\tmp
+[INFO] web.xml file = file:///C:/Users/HP/Downloads/Folders/Documents/CODES/Lectures/JAVA/slack/ChatApp/src/main/webapp/WEB-INF/web.xml
+[INFO] Webapp directory = C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\src\main\webapp
+[INFO] Web defaults = org/eclipse/jetty/webapp/webdefault.xml
+[INFO] Web overrides =  none
+[INFO] jetty-11.0.26; built: 2025-08-14T18:03:14.457Z; git: 7559873b6e46eea7c2c6da2b58327ea2ecf941f4; jvm 21.0.7+8-LTS-245
+[INFO] Session workerName=node0
+[INFO] Started o.e.j.m.p.MavenWebAppContext@64aeaf29{ChatApp,/ChatApp,[file:///C:/Users/HP/Downloads/Folders/Documents/CODES/Lectures/JAVA/slack/ChatApp/src/main/webapp/],AVAILABLE}{file:///C:/Users/HP/Downloads/Folders/Documents/CODES/Lectures/JAVA/slack/ChatApp/src/main/webapp/}
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  5.223 s
+[INFO] Finished at: 2026-03-11T17:29:07+02:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.eclipse.jetty:jetty-maven-plugin:11.0.26:run (default-cli) on project ChatApp: Error starting jetty: Failed to bind to 0.0.0.0/0.0.0.0:8082: Address already in use: bind -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

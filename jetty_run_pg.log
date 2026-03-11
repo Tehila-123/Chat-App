@@ -1,0 +1,99 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.chatapp:ChatApp >-------------------------
+[INFO] Building ChatApp Maven Webapp 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] >>> jetty:11.0.26:run (default-cli) > test-compile @ ChatApp >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ChatApp ---
+[INFO] skip non existing resourceDirectory C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ChatApp ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ChatApp ---
+[INFO] skip non existing resourceDirectory C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ChatApp ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< jetty:11.0.26:run (default-cli) < test-compile @ ChatApp <<<
+[INFO] 
+[INFO] 
+[INFO] --- jetty:11.0.26:run (default-cli) @ ChatApp ---
+[INFO] Configuring Jetty for project: ChatApp Maven Webapp
+[INFO] Classes = C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\target\classes
+[INFO] Context path = /ChatApp
+[INFO] Tmp directory = C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\target\tmp
+[INFO] web.xml file = file:///C:/Users/HP/Downloads/Folders/Documents/CODES/Lectures/JAVA/slack/ChatApp/src/main/webapp/WEB-INF/web.xml
+[INFO] Webapp directory = C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\src\main\webapp
+[INFO] Web defaults = org/eclipse/jetty/webapp/webdefault.xml
+[INFO] Web overrides =  none
+[INFO] jetty-11.0.26; built: 2025-08-14T18:03:14.457Z; git: 7559873b6e46eea7c2c6da2b58327ea2ecf941f4; jvm 21.0.7+8-LTS-245
+[INFO] Session workerName=node0
+[INFO] Started o.e.j.m.p.MavenWebAppContext@6b357eb6{ChatApp,/ChatApp,[file:///C:/Users/HP/Downloads/Folders/Documents/CODES/Lectures/JAVA/slack/ChatApp/src/main/webapp/],AVAILABLE}{file:///C:/Users/HP/Downloads/Folders/Documents/CODES/Lectures/JAVA/slack/ChatApp/src/main/webapp/}
+[INFO] Started ServerConnector@7a36c83a{HTTP/1.1, (http/1.1)}{0.0.0.0:8082}
+[INFO] Started Server@17207f5b{STARTING}[11.0.26,sto=0] @12838ms
+[INFO] Automatic redeployment disabled, see 'mvn jetty:help' for more redeployment options
+User 1 connected: 3eb9ebc1-4752-4fbc-a74f-fa1ba1060c30
+Session closed: 3eb9ebc1-4752-4fbc-a74f-fa1ba1060c30
+User 2 connected: 2659bde7-cb80-4792-a491-b6afae322b35
+org.eclipse.jetty.websocket.core.exception.WebSocketTimeoutException: Connection Idle Timeout
+	at org.eclipse.jetty.websocket.core.internal.WebSocketConnection.onIdleExpired(WebSocketConnection.java:242)
+	at org.eclipse.jetty.io.AbstractEndPoint.onIdleExpired(AbstractEndPoint.java:407)
+	at org.eclipse.jetty.io.IdleTimeout.checkIdleTimeout(IdleTimeout.java:170)
+	at org.eclipse.jetty.io.IdleTimeout.idleCheck(IdleTimeout.java:112)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Session closed: 2659bde7-cb80-4792-a491-b6afae322b35
+User 2 connected: d11b153f-bd38-4262-aea9-81bf698d01af
+org.eclipse.jetty.websocket.core.exception.WebSocketTimeoutException: Connection Idle Timeout
+	at org.eclipse.jetty.websocket.core.internal.WebSocketConnection.onIdleExpired(WebSocketConnection.java:242)
+	at org.eclipse.jetty.io.AbstractEndPoint.onIdleExpired(AbstractEndPoint.java:407)
+	at org.eclipse.jetty.io.IdleTimeout.checkIdleTimeout(IdleTimeout.java:170)
+	at org.eclipse.jetty.io.IdleTimeout.idleCheck(IdleTimeout.java:112)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Session closed: d11b153f-bd38-4262-aea9-81bf698d01af
+User 2 connected: 7b6a0334-ba19-4e3e-804c-b121ee8d521f
+Session closed: 7b6a0334-ba19-4e3e-804c-b121ee8d521f
+User 1 connected: 32a78de6-1a5e-4e0d-aeae-cc13696dc22a
+Session closed: 32a78de6-1a5e-4e0d-aeae-cc13696dc22a
+User 2 connected: 8cb8cee6-6b1e-4a81-abba-8bfa210db7d6
+Session closed: 8cb8cee6-6b1e-4a81-abba-8bfa210db7d6
+User 2 connected: b11b5870-92a0-4d21-823f-992068e060c8
+org.eclipse.jetty.websocket.core.exception.WebSocketTimeoutException: Connection Idle Timeout
+	at org.eclipse.jetty.websocket.core.internal.WebSocketConnection.onIdleExpired(WebSocketConnection.java:242)
+	at org.eclipse.jetty.io.AbstractEndPoint.onIdleExpired(AbstractEndPoint.java:407)
+	at org.eclipse.jetty.io.IdleTimeout.checkIdleTimeout(IdleTimeout.java:170)
+	at org.eclipse.jetty.io.IdleTimeout.idleCheck(IdleTimeout.java:112)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Session closed: b11b5870-92a0-4d21-823f-992068e060c8
+User 1 connected: 8a6b77e1-5ace-46ab-a305-1eabfe15bd46
+org.eclipse.jetty.websocket.core.exception.WebSocketTimeoutException: Connection Idle Timeout
+	at org.eclipse.jetty.websocket.core.internal.WebSocketConnection.onIdleExpired(WebSocketConnection.java:242)
+	at org.eclipse.jetty.io.AbstractEndPoint.onIdleExpired(AbstractEndPoint.java:407)
+	at org.eclipse.jetty.io.IdleTimeout.checkIdleTimeout(IdleTimeout.java:170)
+	at org.eclipse.jetty.io.IdleTimeout.idleCheck(IdleTimeout.java:112)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+Session closed: 8a6b77e1-5ace-46ab-a305-1eabfe15bd46

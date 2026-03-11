@@ -1,0 +1,112 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------------< com.chatapp:ChatApp >-------------------------
+[INFO] Building ChatApp Maven Webapp 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] >>> jetty:11.0.15:run (default-cli) > test-compile @ ChatApp >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ChatApp ---
+[INFO] skip non existing resourceDirectory C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ ChatApp ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ChatApp ---
+[INFO] skip non existing resourceDirectory C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ ChatApp ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] <<< jetty:11.0.15:run (default-cli) < test-compile @ ChatApp <<<
+[INFO] 
+[INFO] 
+[INFO] --- jetty:11.0.15:run (default-cli) @ ChatApp ---
+[INFO] Configuring Jetty for project: ChatApp Maven Webapp
+[INFO] Classes = C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\target\classes
+[INFO] Context path = /ChatApp
+[INFO] Tmp directory = C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\target\tmp
+[INFO] web.xml file = file:///C:/Users/HP/Downloads/Folders/Documents/CODES/Lectures/JAVA/slack/ChatApp/src/main/webapp/WEB-INF/web.xml
+[INFO] Webapp directory = C:\Users\HP\Downloads\Folders\Documents\CODES\Lectures\JAVA\slack\ChatApp\src\main\webapp
+[INFO] Web defaults = org/eclipse/jetty/webapp/webdefault.xml
+[INFO] Web overrides =  none
+[INFO] jetty-11.0.15; built: 2023-04-11T18:37:53.775Z; git: 5bc5e562c8d05c5862505aebe5cf83a61bdbcb96; jvm 21.0.7+8-LTS-245
+[INFO] Session workerName=node0
+[WARNING] Failed startup of context o.e.j.m.p.MavenWebAppContext@6d672bd4{ChatApp,/ChatApp,[file:///C:/Users/HP/Downloads/Folders/Documents/CODES/Lectures/JAVA/slack/ChatApp/src/main/webapp/],UNAVAILABLE}{file:///C:/Users/HP/Downloads/Folders/Documents/CODES/Lectures/JAVA/slack/ChatApp/src/main/webapp/}
+java.lang.IllegalStateException: Multiple servlets map to path /chat: ChatServlet[mapped:DESCRIPTOR:file:///C:/Users/HP/Downloads/Folders/Documents/CODES/Lectures/JAVA/slack/ChatApp/src/main/webapp/WEB-INF/web.xml],com.chatapp.ChatServlet[mapped:ANNOTATION:com.chatapp.ChatServlet]
+    at org.eclipse.jetty.servlet.ServletHandler.updateMappings (ServletHandler.java:1383)
+    at org.eclipse.jetty.servlet.ServletHandler.doStart (ServletHandler.java:181)
+    at org.eclipse.jetty.util.component.AbstractLifeCycle.start (AbstractLifeCycle.java:93)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.start (ContainerLifeCycle.java:171)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.doStart (ContainerLifeCycle.java:114)
+    at org.eclipse.jetty.server.handler.AbstractHandler.doStart (AbstractHandler.java:89)
+    at org.eclipse.jetty.security.SecurityHandler.doStart (SecurityHandler.java:392)
+    at org.eclipse.jetty.security.ConstraintSecurityHandler.doStart (ConstraintSecurityHandler.java:407)
+    at org.eclipse.jetty.util.component.AbstractLifeCycle.start (AbstractLifeCycle.java:93)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.start (ContainerLifeCycle.java:171)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.doStart (ContainerLifeCycle.java:114)
+    at org.eclipse.jetty.server.handler.AbstractHandler.doStart (AbstractHandler.java:89)
+    at org.eclipse.jetty.server.handler.ScopedHandler.doStart (ScopedHandler.java:112)
+    at org.eclipse.jetty.server.session.SessionHandler.doStart (SessionHandler.java:485)
+    at org.eclipse.jetty.util.component.AbstractLifeCycle.start (AbstractLifeCycle.java:93)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.start (ContainerLifeCycle.java:171)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.doStart (ContainerLifeCycle.java:114)
+    at org.eclipse.jetty.server.handler.AbstractHandler.doStart (AbstractHandler.java:89)
+    at org.eclipse.jetty.server.handler.ScopedHandler.doStart (ScopedHandler.java:112)
+    at org.eclipse.jetty.server.handler.ContextHandler.startContext (ContextHandler.java:961)
+    at org.eclipse.jetty.servlet.ServletContextHandler.startContext (ServletContextHandler.java:388)
+    at org.eclipse.jetty.webapp.WebAppContext.startContext (WebAppContext.java:1305)
+    at org.eclipse.jetty.server.handler.ContextHandler.doStart (ContextHandler.java:902)
+    at org.eclipse.jetty.servlet.ServletContextHandler.doStart (ServletContextHandler.java:306)
+    at org.eclipse.jetty.webapp.WebAppContext.doStart (WebAppContext.java:533)
+    at org.eclipse.jetty.maven.plugin.MavenWebAppContext.doStart (MavenWebAppContext.java:294)
+    at org.eclipse.jetty.util.component.AbstractLifeCycle.start (AbstractLifeCycle.java:93)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.start (ContainerLifeCycle.java:171)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.doStart (ContainerLifeCycle.java:121)
+    at org.eclipse.jetty.server.handler.AbstractHandler.doStart (AbstractHandler.java:89)
+    at org.eclipse.jetty.util.component.AbstractLifeCycle.start (AbstractLifeCycle.java:93)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.start (ContainerLifeCycle.java:171)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.doStart (ContainerLifeCycle.java:121)
+    at org.eclipse.jetty.server.handler.AbstractHandler.doStart (AbstractHandler.java:89)
+    at org.eclipse.jetty.util.component.AbstractLifeCycle.start (AbstractLifeCycle.java:93)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.start (ContainerLifeCycle.java:171)
+    at org.eclipse.jetty.server.Server.start (Server.java:470)
+    at org.eclipse.jetty.util.component.ContainerLifeCycle.doStart (ContainerLifeCycle.java:114)
+    at org.eclipse.jetty.server.handler.AbstractHandler.doStart (AbstractHandler.java:89)
+    at org.eclipse.jetty.server.Server.doStart (Server.java:415)
+    at org.eclipse.jetty.util.component.AbstractLifeCycle.start (AbstractLifeCycle.java:93)
+    at org.eclipse.jetty.maven.plugin.JettyEmbedder.doStart (JettyEmbedder.java:223)
+    at org.eclipse.jetty.util.component.AbstractLifeCycle.start (AbstractLifeCycle.java:93)
+    at org.eclipse.jetty.maven.plugin.JettyRunMojo.startJettyEmbedded (JettyRunMojo.java:97)
+    at org.eclipse.jetty.maven.plugin.AbstractWebAppMojo.startJetty (AbstractWebAppMojo.java:441)
+    at org.eclipse.jetty.maven.plugin.AbstractWebAppMojo.execute (AbstractWebAppMojo.java:419)
+    at org.eclipse.jetty.maven.plugin.JettyRunMojo.execute (JettyRunMojo.java:85)
+    at org.apache.maven.plugin.DefaultBuildPluginManager.executeMojo (DefaultBuildPluginManager.java:126)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute2 (MojoExecutor.java:328)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.doExecute (MojoExecutor.java:316)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:212)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:174)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.access$000 (MojoExecutor.java:75)
+    at org.apache.maven.lifecycle.internal.MojoExecutor$1.run (MojoExecutor.java:162)
+    at org.apache.maven.plugin.DefaultMojosExecutionStrategy.execute (DefaultMojosExecutionStrategy.java:39)
+    at org.apache.maven.lifecycle.internal.MojoExecutor.execute (MojoExecutor.java:159)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:105)
+    at org.apache.maven.lifecycle.internal.LifecycleModuleBuilder.buildProject (LifecycleModuleBuilder.java:73)
+    at org.apache.maven.lifecycle.internal.builder.singlethreaded.SingleThreadedBuilder.build (SingleThreadedBuilder.java:53)
+    at org.apache.maven.lifecycle.internal.LifecycleStarter.execute (LifecycleStarter.java:118)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:261)
+    at org.apache.maven.DefaultMaven.doExecute (DefaultMaven.java:173)
+    at org.apache.maven.DefaultMaven.execute (DefaultMaven.java:101)
+    at org.apache.maven.cli.MavenCli.execute (MavenCli.java:906)
+    at org.apache.maven.cli.MavenCli.doMain (MavenCli.java:283)
+    at org.apache.maven.cli.MavenCli.main (MavenCli.java:206)
+    at jdk.internal.reflect.DirectMethodHandleAccessor.invoke (DirectMethodHandleAccessor.java:103)
+    at java.lang.reflect.Method.invoke (Method.java:580)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launchEnhanced (Launcher.java:255)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.launch (Launcher.java:201)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.mainWithExitCode (Launcher.java:361)
+    at org.codehaus.plexus.classworlds.launcher.Launcher.main (Launcher.java:314)
+[INFO] Started ServerConnector@3c54ddec{HTTP/1.1, (http/1.1)}{0.0.0.0:8080}
+[INFO] Started Server@4bc59b27{STARTING}[11.0.15,sto=0] @8788ms
+[INFO] Automatic redeployment disabled, see 'mvn jetty:help' for more redeployment options

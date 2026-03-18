@@ -19,4 +19,5 @@ com\chatapp\servlets\TestServlet.class
 com\chatapp\models\User.class
 com\chatapp\websocket\ChatEndpoint.class
 com\chatapp\dao\MessageDAO.class
+com\chatapp\websocket\ChatEndpoint$1.class
 com\chatapp\dao\PrivateMessageDAO.class

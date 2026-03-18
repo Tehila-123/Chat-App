@@ -57,7 +57,7 @@ function showNewRoomModal() {
     setTimeout(() => document.getElementById('new-room-input').focus(), 50);
 }
 
-let currentPrivateUserId = null;
+currentPrivateUserId = null;
 
 function startPrivateChat(targetUserId, userName) {
     currentPrivateUserId = targetUserId;

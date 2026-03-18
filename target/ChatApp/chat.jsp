@@ -126,7 +126,7 @@
     <input type="hidden" id="userId" value="<%= user.getId() %>">
     <input type="hidden" id="username" value="<%= user.getUsername() %>">
 
-    <script src="js/websocket.js"></script>
-    <script src="js/chat.js"></script>
+    <script src="js/websocket.js?v=<%= System.currentTimeMillis() %>"></script>
+    <script src="js/chat.js?v=<%= System.currentTimeMillis() %>"></script>
 </body>
 </html>
